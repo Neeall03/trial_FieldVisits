@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<model type="com.apple.IDECoreDataModeler.DataModel" documentVersion="1.0" lastSavedToolsVersion="1" systemVersion="11A491" minimumToolsVersion="Automatic" sourceLanguage="Swift" usedWithCloudKit="false" userDefinedModelVersionIdentifier="">
+    <entity name="VisitRecord" representedClassName="NSManagedObject" syncable="YES">
+        <attribute name="id" optional="NO" attributeType="UUID" usesScalarValueType="NO"/>
+        <attribute name="shopName" optional="NO" attributeType="String"/>
+        <attribute name="outcome" optional="NO" attributeType="String"/>
+        <attribute name="note" optional="NO" attributeType="String"/>
+                <attribute name="photoData" optional="YES" attributeType="Binary" allowsExternalBinaryDataStorage="YES"/>
+        <attribute name="visitedAt" optional="NO" attributeType="Date" usesScalarValueType="NO"/>
+        <attribute name="syncStatus" optional="NO" attributeType="String"/>
+    </entity>
+    <elements>
+        <element name="VisitRecord" positionX="117" positionY="-18" width="128" height="154"/>
+    </elements>
+</model>
